@@ -1,0 +1,4 @@
+config.ini
+data/
+.venv/
+__pycache__/
